@@ -1,25 +1,25 @@
 class DbxCli < Formula
   desc "Command-line interface for DBX database connections, schema, and safe queries"
   homepage "https://github.com/t8y2/dbx"
-  version "0.4.146"
+  version "0.4.148"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-cli-darwin-x64.tar.gz"
-      sha256 "c0d081f2ca7bfc7e867ee78763cdc04b90bfb7f5663f8fe0b2ea8675dfca117b"
+      sha256 "98b34f7c4bb9aead8072d8ca438c2a600d84cd1899f21fb71a5ac08aa9a2a031"
     else
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-cli-darwin-arm64.tar.gz"
-      sha256 "71da648c2495b58711053acef9f1b34e46068deff136376aad3631bd20b15f7d"
+      sha256 "0b790b86749b8ee23eddd260a27413b272b3590c8173d9006c98e961b0f28e73"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-cli-linux-x64-gnu.tar.gz"
-      sha256 "9b74d8830b086b2f95722d6f67993a41407cb3d3e571084ca348e162a8758d7c"
+      sha256 "5600c32da9cd54f5df30a238bf9f402136f00f0f431c5db1d9b06e4061ffaed4"
     else
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-cli-linux-arm64-gnu.tar.gz"
-      sha256 "5a2a29fd7c2b30ac119d8363d5e84fab90a70ccc935f9e2c7ccd61911dace6f5"
+      sha256 "7e5af1c8a1c7e5f048c8d942e8ea08d38fea363a4fe40307e663a7a1136780d7"
     end
   end
 
