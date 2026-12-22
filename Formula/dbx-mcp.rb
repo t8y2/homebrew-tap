@@ -1,25 +1,25 @@
 class DbxMcp < Formula
   desc "Native MCP server for DBX database connections, schema, and safe queries"
   homepage "https://github.com/t8y2/dbx"
-  version "0.4.154"
+  version "0.4.155"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-mcp-darwin-x64.tar.gz"
-      sha256 "fad062fd9ca36b8c06dce690f3aa78591061ca24959cd3a99b9e70dee3e4ea0e"
+      sha256 "8d3ed1350b90da349d1afb881a3a8632c44f81f662ef82a413d45bec1f171a37"
     else
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-mcp-darwin-arm64.tar.gz"
-      sha256 "5b89603fb77f6fd89c055de362806c1fb2356a85523e098844aeab84cba40b0c"
+      sha256 "bc61e8af5b960474c7316c7bdd6b780db6a8261ad1578ebbbc66ae8ad7ebcdcd"
     end
   end
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-mcp-linux-x64-gnu.tar.gz"
-      sha256 "d7ede0ba074a01063ff1f516cbe61acf0a2fd9ff64f5b715259347c8e1c13bb4"
+      sha256 "6a481bd62660c01764e3bfe7362f573d9e982f48bb205031b5160c3bb8022b0c"
     else
       url "https://github.com/t8y2/dbx/releases/download/packages-v#{version}/dbx-mcp-linux-arm64-gnu.tar.gz"
-      sha256 "8e393901b3a806ea32a2b6ec0e820af050c01130d576ff648e28bc35d30a00d2"
+      sha256 "1e855fef80c3094ad0a16f96dbc3813e55aad0f394b7470ff996daa0392dfa78"
     end
   end
 
